@@ -21,6 +21,7 @@ opentelemetry-exporter-otlp-proto-http
 opentelemetry-instrumentation
 opentelemetry-instrumentation-flask
 opentelemetry-instrumentation-jinja2
+opentelemetry-instrumentation-logging
 opentelemetry-instrumentation-pymongo
 opentelemetry-instrumentation-requests
 opentelemetry-instrumentation-system-metrics
